@@ -1,0 +1,28 @@
+---
+import Base from '../layouts/Base.astro';
+import { links } from '../config';
+---
+
+<Base title="Community"
+  ><header class="page-header">
+    <p class="eyebrow">Open source</p><h1>Follow the code, help shape the tool.</h1><p class="lead">
+      Kalcite’s source and project discussion live in the Kalcite GitHub organization.
+    </p>
+  </header><article class="page-content">
+    <h2>Places to start</h2><ul>
+      <li><a href={links.github}>Kalcite GitHub organization ↗</a></li><li>
+        <a href={links.source}>Main source repository ↗</a>
+      </li><li><a href={links.issues}>Issue tracker ↗</a></li><li>
+        <a href={links.docs}>Technical documentation</a>
+      </li>
+    </ul><h2>Contributing</h2><p>
+      Read the contributor guide in the docs before opening a change. The existing source repository
+      contains independent crates and a root super-project arrangement, so confirm the intended
+      repository before editing.
+    </p><h2>Community links</h2><p>
+      No chat or social spaces are listed here because the current source does not establish
+      official destinations. Add confirmed URLs in the centralized site configuration when they
+      exist.
+    </p>
+  </article></Base
+>

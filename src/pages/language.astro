@@ -1,0 +1,36 @@
+---
+import Base from '../layouts/Base.astro';
+---
+
+<Base title="Language"
+  ><header class="page-header">
+    <p class="eyebrow">Kalcite language</p><h1>Typed code with its costs in view.</h1><p
+      class="lead"
+    >
+      Kalcite uses braces, semicolons, explicit types, and fixed-size containers—the kind of syntax
+      that travels well between a first game and a constrained device.
+    </p>
+  </header><article class="page-content">
+    <h2>Canonical style</h2><div class="code-card">
+      <pre><code>public class Pong extend Game &#123;
+  public const [u16; 2] Screen = [320, 240];
+
+  public void Update() &#123;
+    if (Input.held(Key.Up)) &#123;
+      // update game state
+    &#125;
+  &#125;
+&#125;</code></pre>
+    </div><h2>What exists today</h2><p>
+      The source specification describes classes, structs, fixed arrays, attributes, functions,
+      conditions, loops, comments, modules and imports. HIR support includes expressions,
+      assignments, calls, member access, arrays, <code>if</code>/<code>else</code>, <code
+        >while</code
+      >, and <code>return</code>.
+    </p><h2>What is still in motion</h2><p>
+      <code>match</code>, payload enums, scene references, compile-time pool allocation and stronger
+      type checking are listed as future compiler work. The documentation labels them as planned
+      rather than treating them as syntax you can depend on.
+    </p>
+  </article></Base
+>

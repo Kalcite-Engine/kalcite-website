@@ -1,0 +1,141 @@
+---
+import Base from '../layouts/Base.astro';
+import MascotSlot from '../components/MascotSlot.astro';
+import { links } from '../config';
+---
+
+<Base>
+  <section class="hero">
+    <div>
+      <p class="eyebrow">A language • a 2D engine • a smaller runtime</p>
+      <h1>Make games. Build apps. Keep the <em>weight</em> off.</h1>
+      <p class="lead">
+        Kalcite is a compiled language and 2D engine for people who want direct, understandable
+        tools—from a NumWorks calculator to native desktop development.
+      </p>
+      <div class="actions">
+        <a class="button warm" href={links.docs}>Get started</a><a
+          class="button alt"
+          href={links.docs}>Documentation</a
+        ><a class="button alt" href={links.github}>GitHub ↗</a>
+      </div>
+    </div>
+    <MascotSlot size="hero" label="Hero mascot placeholder" />
+  </section>
+  <div class="tideline"></div>
+  <div class="band">
+    <section class="section">
+      <p class="eyebrow">Why Kalcite</p><h2>A clear path from source to target.</h2><p
+        class="section-intro"
+      >
+        The project puts explicit cost, predictable memory, and approachable syntax in the same
+        room. There is no Kalcite VM or garbage collector hiding in the finished program.
+      </p><div class="feature-list">
+        <article class="feature">
+          <h3>Compiled ahead of time</h3><p>
+            Kalcite lowers source through syntax, HIR and MIR into native-oriented backends.
+          </p>
+        </article><article class="feature">
+          <h3>Made for constraints</h3><p>
+            Fixed-capacity pools and generation-checked handles help keep game memory visible.
+          </p>
+        </article><article class="feature">
+          <h3>Friendly braces</h3><p>
+            A typed, C#-shaped language with explicit declarations and familiar blocks.
+          </p>
+        </article>
+      </div>
+    </section>
+  </div>
+  <section class="section split">
+    <div>
+      <p class="eyebrow">The language</p><h2>Say the important parts out loud.</h2><p
+        class="section-intro"
+      >
+        Types, capacity, visibility, and intent are all present in the source. The runtime does less
+        guessing, so you can reason about what a program costs.
+      </p><a class="button alt" href="/kalcite-website/language">Explore the language</a>
+    </div><div class="code-card" aria-label="Kalcite code example">
+      <pre><code><span class="orange">@pool(32)</span>
+public class Bullet extend Entity &#123;
+  public Vec2fx position;
+&#125;
+
+private Pool[Bullet; 32] bullets;
+private Handle[Bullet] bullet;</code></pre>
+    </div>
+  </section>
+  <div class="tideline"></div>
+  <div class="band">
+    <section class="section">
+      <p class="eyebrow">Toolchain / workflow</p><h2>Small stages. Concrete output.</h2><div
+        class="process"
+      >
+        <div>Source<br /><strong>.klc</strong></div><div>
+          Compiler<br /><strong>HIR → MIR</strong>
+        </div><div>Object<br /><strong>.kco</strong></div><div>
+          Target<br /><strong>native / platform</strong>
+        </div>
+      </div><p class="section-intro">
+        The current compiler pipeline generates a versioned compiled object and routes code to
+        target backends. The NumWorks route produces an EADK Rust project for the official tooling.
+      </p>
+    </section>
+  </div>
+  <section class="section split">
+    <div>
+      <p class="eyebrow">Editor and tooling</p><h2>
+        Bring your own editor—or meet the integrated work in progress.
+      </h2><p class="section-intro">
+        Kalcite already includes VS Code and Zed syntax tooling, plus an LSP crate. The graphical
+        editor exists as a project crate; its public workflow documentation stays carefully scoped
+        while it evolves.
+      </p><a class="button alt" href="/kalcite-website/editor">Tooling status</a>
+    </div><MascotSlot size="wide" label="Conceptual editor mascot placeholder" />
+  </section>
+  <section class="section">
+    <p class="eyebrow">Targets, honestly</p><h2>
+      Built around real targets; clear about the rest.
+    </h2><div class="feature-list">
+      <article class="feature">
+        <span class="status">Current</span><h3>NumWorks</h3><p>
+          Reference constrained target with EADK integration and `.nwa` build tooling.
+        </p>
+      </article><article class="feature">
+        <span class="status">Current</span><h3>Desktop</h3><p>
+          A native development runner keeps the same logical 320×240 RGB565 framebuffer.
+        </p>
+      </article><article class="feature">
+        <span class="status planned">Planned</span><h3>WebAssembly</h3><p>
+          The project roadmap names WebAssembly; a web backend is not documented as available.
+        </p>
+      </article>
+    </div>
+  </section>
+  <div class="tideline"></div>
+  <div class="band">
+    <section class="section split">
+      <div>
+        <p class="eyebrow">Kally</p><h2>
+          An axolotl, a little calcite, and plenty of room to grow.
+        </h2><p class="section-intro">
+          Kally is Kalcite’s mascot. Official artwork belongs here when it is ready; this site
+          deliberately keeps that space open and useful in the meantime.
+        </p><a class="button alt" href="/kalcite-website/kally">Meet Kally</a>
+      </div><MascotSlot size="square" label="Kally introduction placeholder" />
+    </section>
+  </div>
+  <section class="section">
+    <p class="eyebrow">Get started</p><h2>Start from source, not a sales pitch.</h2><p
+      class="section-intro"
+    >
+      Read the installation notes, run a first program, or inspect the language and compiler
+      reference.
+    </p><div class="actions">
+      <a class="button warm" href={links.docs}>Read the docs</a><a
+        class="button alt"
+        href={links.source}>Browse source ↗</a
+      >
+    </div>
+  </section>
+</Base>

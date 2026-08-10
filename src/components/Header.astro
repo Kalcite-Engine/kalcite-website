@@ -1,0 +1,67 @@
+---
+import { links } from '../config';
+const path = Astro.url.pathname;
+const nav = [
+  ['Features', '/features'],
+  ['Language', '/language'],
+  ['Editor', '/editor'],
+  ['Platforms', '/platforms'],
+  ['Kally', '/kally'],
+  ['Community', '/community'],
+  ['About', '/about'],
+];
+---
+
+<a class="skip-link" href="#content">Skip to content</a>
+<header class="site-header">
+  <a class="brand" href="/kalcite-website/" aria-label="Kalcite home"
+    ><span class="brand-mark">K</span><span>Kalcite</span></a
+  >
+  <nav aria-label="Main navigation">
+    <button class="menu-button" aria-expanded="false" aria-controls="site-nav">Menu</button><div
+      id="site-nav"
+      class="nav-links"
+    >
+      {
+        nav.map(([label, href]) => (
+          <a
+            href={`/kalcite-website${href}`}
+            aria-current={path.endsWith(href) ? 'page' : undefined}
+          >
+            {label}
+          </a>
+        ))
+      }
+      <a href={links.docs}>Docs ↗</a><a class="github-link" href={links.github}>GitHub ↗</a>
+    </div>
+  </nav>
+  <button class="theme-toggle" type="button" aria-label="Use dark theme" title="Toggle colour theme"
+    >◐</button
+  >
+</header>
+<script is:inline>
+  const button = document.querySelector('.theme-toggle');
+  const menu = document.querySelector('.menu-button');
+  const nav = document.querySelector('#site-nav');
+  const stored = localStorage.getItem('kalcite-theme');
+  if (stored) document.documentElement.dataset.theme = stored;
+  const reflect = () => {
+    const dark =
+      document.documentElement.dataset.theme === 'dark' ||
+      (!document.documentElement.dataset.theme &&
+        matchMedia('(prefers-color-scheme: dark)').matches);
+    button?.setAttribute('aria-label', dark ? 'Use light theme' : 'Use dark theme');
+  };
+  reflect();
+  button?.addEventListener('click', () => {
+    const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+    document.documentElement.dataset.theme = next;
+    localStorage.setItem('kalcite-theme', next);
+    reflect();
+  });
+  menu?.addEventListener('click', () => {
+    const open = menu.getAttribute('aria-expanded') === 'true';
+    menu.setAttribute('aria-expanded', String(!open));
+    nav?.classList.toggle('open', !open);
+  });
+</script>

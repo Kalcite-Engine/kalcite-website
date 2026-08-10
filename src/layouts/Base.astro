@@ -1,0 +1,27 @@
+---
+import '../styles.css';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import { site } from '../config';
+const { title, description = site.description } = Astro.props;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+---
+
+<!doctype html>
+<html lang="en">
+  <head
+    ><meta charset="utf-8" /><meta
+      name="viewport"
+      content="width=device-width, initial-scale=1"
+    /><meta name="description" content={description} /><link
+      rel="canonical"
+      href={canonical}
+    /><meta property="og:title" content={title ? `${title} · ${site.name}` : site.name} /><meta
+      property="og:description"
+      content={description}
+    /><meta name="twitter:card" content="summary" /><meta
+      name="theme-color"
+      content="#f7f1e7"
+    /><title>{title ? `${title} · ${site.name}` : site.name}</title></head
+  ><body><Header /><main id="content"><slot /></main><Footer /></body>
+</html>

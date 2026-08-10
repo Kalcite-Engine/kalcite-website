@@ -1,0 +1,16 @@
+---
+import { links } from '../config';
+import MascotSlot from './MascotSlot.astro';
+---
+
+<footer class="site-footer">
+  <div>
+    <a class="brand" href="/kalcite-website/"
+      ><span class="brand-mark">K</span><span>Kalcite</span></a
+    ><p>Small tools, real programs, calm waters.</p>
+  </div><div class="footer-links">
+    <a href={links.docs}>Documentation</a><a href={links.source}>Source code ↗</a><a
+      href="/kalcite-website/community">Community</a
+    ><a href="/kalcite-website/kally">Meet Kally</a>
+  </div><MascotSlot size="inline" label="Footer mascot placeholder" />
+</footer>

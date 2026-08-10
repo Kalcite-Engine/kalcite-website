@@ -1,0 +1,30 @@
+---
+import Base from '../layouts/Base.astro';
+import MascotSlot from '../components/MascotSlot.astro';
+---
+
+<Base title="Editor & tooling"
+  ><header class="page-header">
+    <p class="eyebrow">Editor & tooling</p><h1>Keep the edit–check–run loop nearby.</h1><p
+      class="lead"
+    >
+      Kalcite includes editor-facing work alongside the compiler, without pretending every planned
+      interface is already finished.
+    </p>
+  </header><article class="page-content">
+    <MascotSlot size="wide" label="Documentation helper mascot placeholder" /><h2>
+      Available integrations
+    </h2><p>
+      The repository contains a VS Code extension with language configuration, syntax grammar and
+      snippets; a Zed extension backed by a Tree-sitter grammar; and an LSP crate.
+    </p><h2>Integrated editor</h2><p>
+      <span class="status planned">Work in progress</span> The source tree includes a <code
+        >kalcite-editor</code
+      > crate. Its current public capability set is not established enough to promise a particular graphical
+      workflow here.
+    </p><div class="definition">
+      Conceptual UI only: production screenshots will be added only when an editor workflow is
+      stable and official artwork is available.
+    </div>
+  </article></Base
+>

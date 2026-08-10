@@ -1,0 +1,9 @@
+---
+const { size = 'inline', label = 'Mascot artwork slot' } = Astro.props;
+---
+
+<figure class:list={['mascot-slot', size]} aria-label={label}>
+  <div class="waterline" aria-hidden="true"></div>
+  <span>Placeholder for Kally</span>
+  <i class="facet one" aria-hidden="true"></i><i class="facet two" aria-hidden="true"></i>
+</figure>

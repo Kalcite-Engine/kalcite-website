@@ -1,0 +1,25 @@
+---
+import Base from '../layouts/Base.astro';
+---
+
+<Base title="Features"
+  ><header class="page-header">
+    <p class="eyebrow">The useful parts</p><h1>Tools that show their work.</h1><p class="lead">
+      Kalcite’s design is about retaining a useful mental model as a project grows.
+    </p>
+  </header><article class="page-content">
+    <h2>Compiled, without an interpreter</h2><p>
+      The implementation documents an ahead-of-time path from Kalcite syntax to HIR, MIR, a Rust
+      backend and platform-specific output. A deployed program does not embed a Kalcite bytecode VM.
+    </p><h2>Predictable game memory</h2><p>
+      Fixed pools and generational handles are part of the language model. They provide a bounded
+      home for game objects while making stale references detectable.
+    </p><h2>A real project format</h2><p>
+      Projects use <code>kalcite.toml</code>, scripts, scenes, assets and input maps. The CLI can
+      discover and validate a multi-script project before building it.
+    </p><h2>Native-minded platforms</h2><p>
+      NumWorks is the reference constrained platform. A desktop runner is available for development,
+      and TI support is present in the CLI. WebAssembly remains planned.
+    </p>
+  </article></Base
+>
