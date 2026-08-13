@@ -1,5 +1,5 @@
 ---
-import { links } from '../config';
+import { links, site } from '../config';
 const path = Astro.url.pathname;
 const nav = [
   ['Features', '/features'],
@@ -33,7 +33,9 @@ const nav = [
           </a>
         ))
       }
-      <a href={links.docs}>Docs ↗</a><a class="github-link" href={links.github}>GitHub ↗</a>
+      <a href={links.docs} aria-label={`${site.documentationVersion} documentation`}
+        >Docs: {site.documentationVersion} ↗</a
+      ><a class="github-link" href={links.github}>GitHub ↗</a>
     </div>
   </nav>
   <button class="theme-toggle" type="button" aria-label="Use dark theme" title="Toggle colour theme"

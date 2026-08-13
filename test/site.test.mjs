@@ -13,3 +13,12 @@ test('applications page distinguishes current foundations from planned UI', asyn
   assert.match(page, /Work in progress/);
   assert.match(page, /Planned/);
 });
+
+test('site links visitors to the Kally versioned manual', async () => {
+  const [config, header] = await Promise.all([
+    readFile(new URL('../src/config.ts', import.meta.url), 'utf8'),
+    readFile(new URL('../src/components/Header.astro', import.meta.url), 'utf8'),
+  ]);
+  assert.match(config, /documentationVersion: 'Kally 0\.14'/);
+  assert.match(header, /Docs: \{site\.documentationVersion\}/);
+});

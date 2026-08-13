@@ -8,6 +8,7 @@ export const links = {
 
 export const site = {
   name: 'Kalcite',
+  documentationVersion: 'Kally 0.14',
   description:
     'A compiled language and scene engine for native applications, games, and constrained devices.',
 } as const;
