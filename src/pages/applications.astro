@@ -1,0 +1,40 @@
+---
+import Base from '../layouts/Base.astro';
+import { links } from '../config';
+---
+
+<Base title="Applications and UI">
+  <header class="page-header">
+    <p class="eyebrow">Applications and UI</p>
+    <h1>One compiled scene system for tools, interfaces, and games.</h1>
+    <p class="lead">
+      Kalcite is expanding from constrained game development toward native applications without
+      adding a VM, garbage collector, or opaque UI runtime.
+    </p>
+  </header>
+  <article class="page-content">
+    <h2><span class="status">Current</span> A static UI foundation</h2>
+    <p>
+      Scenes already have controls, simple containers, keyboard focus, static button signals, and
+      shared rendering on desktop and NumWorks. The desktop runner is currently a 320×240 RGB565
+      game-development surface.
+    </p>
+    <h2><span class="status planned">Work in progress</span> Explicit application contracts</h2>
+    <p>
+      Profiles for CLI, UI, games, embedded applications, and WebAssembly are being introduced with
+      explicit target capabilities. The goal is simple: a project must declare the platform services
+      it needs, and an unsupported request fails before build.
+    </p>
+    <h2><span class="status planned">Planned</span> Rich native UI</h2>
+    <p>
+      Adaptive layout, text metrics, pointer input, accessibility, typed bindings, styles, virtual
+      lists, and optional native adapters are planned. They will extend the scene system instead of
+      creating a separate framework.
+    </p>
+    <p>
+      Read the detailed <a href={links.docs + 'roadmap/applications-and-ui/'}
+        >applications and UI roadmap</a
+      > for current limits and planned delivery.
+    </p>
+  </article>
+</Base>

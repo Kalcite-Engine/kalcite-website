@@ -8,5 +8,6 @@ export const links = {
 
 export const site = {
   name: 'Kalcite',
-  description: 'A lightweight compiled language and 2D engine for games and applications.',
+  description:
+    'A compiled language and scene engine for native applications, games, and constrained devices.',
 } as const;
