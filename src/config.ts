@@ -1,9 +1,9 @@
 export const links = {
-  github: 'https://github.com/kalcite-lang',
+  github: 'https://github.com/Kalcite-Engine',
   docs: '/kalcite-docs/',
   website: '/kalcite-website/',
-  issues: 'https://github.com/kalcite-lang/kalcite/issues',
-  source: 'https://github.com/kalcite-lang/kalcite',
+  issues: 'https://github.com/Kalcite-Engine/Kalcite/issues',
+  source: 'https://github.com/Kalcite-Engine/Kalcite',
 } as const;
 
 export const site = {

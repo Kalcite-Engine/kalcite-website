@@ -22,3 +22,15 @@ test('site links visitors to the Kally versioned manual', async () => {
   assert.match(config, /documentationVersion: 'Kally 0\.14'/);
   assert.match(header, /Docs: \{site\.documentationVersion\}/);
 });
+
+test('language and editor pages publish lint and VS Code media honestly', async () => {
+  const [language, editor] = await Promise.all([
+    readFile(new URL('../src/pages/language.astro', import.meta.url), 'utf8'),
+    readFile(new URL('../src/pages/editor.astro', import.meta.url), 'utf8'),
+  ]);
+  assert.match(language, /kalcite lint FILE\.klc/);
+  assert.match(language, /lint-native-escape\.svg/);
+  assert.match(editor, /vscode-kalcite-preview\.svg/);
+  assert.match(editor, /vscode-kalcite-preview\.mp4/);
+  assert.match(editor, /not.*live LSP diagnostics/i);
+});

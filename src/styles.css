@@ -421,6 +421,26 @@ button:focus-visible {
   background: var(--muted);
   margin: 1.3rem 0;
 }
+
+.media-card {
+  display: block;
+  width: 100%;
+  margin: 1.5rem 0;
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  background: var(--surface);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+figure.media-card img {
+  display: block;
+  width: 100%;
+}
+figure.media-card figcaption {
+  padding: 0.9rem 1rem;
+  color: var(--quiet);
+  font-size: 0.95rem;
+}
 .site-footer {
   border-top: 1px solid var(--line);
   max-width: 1180px;

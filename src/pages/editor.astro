@@ -16,15 +16,36 @@ import MascotSlot from '../components/MascotSlot.astro';
       Available integrations
     </h2><p>
       The repository contains a VS Code extension with language configuration, syntax grammar and
-      snippets; a Zed extension backed by a Tree-sitter grammar; and an LSP crate.
+      snippets; a Zed extension backed by a Tree-sitter grammar; and an LSP crate. The VS Code
+      integration is syntax-focused today: use the installed CLI in its integrated terminal for
+      <code>kalcite lint</code>, <code>check</code>, and <code>build</code>.
     </p><h2>Integrated editor</h2><p>
       <span class="status planned">Work in progress</span> The source tree includes a <code
         >kalcite-editor</code
       > crate. Its current public capability set is not established enough to promise a particular graphical
       workflow here.
-    </p><div class="definition">
-      Conceptual UI only: production screenshots will be added only when an editor workflow is
-      stable and official artwork is available.
-    </div>
+    </p><figure class="media-card">
+      <img
+        src="/kalcite-website/media/vscode-kalcite-preview.svg"
+        alt="Kalcite source preview in the VS Code extension"
+        loading="lazy"
+      /><figcaption>
+        Source-faithful preview of the extension’s grammar, bracket rules, comments, and snippets.
+      </figcaption>
+    </figure><h2>VS Code preview video</h2><video
+      class="media-card"
+      controls
+      muted
+      playsinline
+      preload="metadata"
+      poster="/kalcite-website/media/vscode-kalcite-preview.svg"
+    >
+      <source src="/kalcite-website/media/vscode-kalcite-preview.mp4" type="video/mp4" />
+      Your browser does not support the preview video.
+    </video><p class="definition">
+      This short visual preview is generated from the extension’s checked-in syntax assets; it is
+      not presented as a recording of live LSP diagnostics. A live workflow video can replace it
+      once that integration is released.
+    </p>
   </article></Base
 >

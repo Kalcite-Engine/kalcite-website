@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import { links } from '../config';
 ---
 
 <Base title="Language"
@@ -31,6 +32,24 @@ import Base from '../layouts/Base.astro';
       <code>match</code>, payload enums, scene references, compile-time pool allocation and stronger
       type checking are listed as future compiler work. The documentation labels them as planned
       rather than treating them as syntax you can depend on.
+    </p>
+    <h2>Language lint</h2><p>
+      <span class="status">Current</span>
+      <code>kalcite lint FILE.klc</code> adds a static review pass to the edit–check–run loop. It flags
+      unbounded fields, missing or invalid pool capacities, incomplete node references, overly terse public
+      functions, and native-code escape hatches.
+    </p><figure class="media-card">
+      <img
+        src="/kalcite-website/media/lint-native-escape.svg"
+        alt="Terminal output from Kalcite lint showing KLC3001 and KLC3002 native-code warnings"
+        loading="lazy"
+      /><figcaption>
+        Real CLI output from <code>examples/native_escape</code>: warnings make portable-cost
+        boundaries visible without pretending the native code is forbidden.
+      </figcaption>
+    </figure><p>
+      Errors return a failing exit status, so the same command can protect CI. Read the
+      <a href={links.docs + 'reference/lint/'}>complete Kally lint reference</a> for every current rule.
     </p>
   </article></Base
 >
