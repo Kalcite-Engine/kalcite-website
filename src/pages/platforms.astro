@@ -4,16 +4,16 @@ import Base from '../layouts/Base.astro';
 
 <Base title="Platforms"
   ><header class="page-header">
-    <p class="eyebrow">Platforms</p><h1>
-      One constrained core, with room for native applications.
-    </h1><p class="lead">
+    <p class="eyebrow">Platforms</p><h1>Compiled targets, with constraints made explicit.</h1><p
+      class="lead"
+    >
       Platform support is distinguished by implementation status, not aspiration.
     </p>
   </header><article class="page-content">
-    <h2><span class="status">Current</span> NumWorks</h2><p>
-      The reference target uses Rust’s <code>thumbv7em-none-eabihf</code> target, a 320×240 display and
-      the EADK ABI. Kalcite emits a small <code>no_std</code> Rust project and delegates `.nwa` packaging
-      to the NumWorks toolchain.
+    <h2><span class="status">Current</span> Constrained hardware reference: NumWorks</h2><p>
+      The NumWorks route is a reference implementation for constrained hardware, using Rust’s
+      <code>thumbv7em-none-eabihf</code> target, a 320×240 display and the EADK ABI. Kalcite emits a small
+      <code>no_std</code> Rust project and delegates `.nwa` packaging to the NumWorks toolchain.
     </p><h2><span class="status">Current</span> Desktop development</h2><p>
       The desktop runner presents the same 320×240 RGB565 logical framebuffer with nearest-neighbour
       scaling. It is useful for checking a game before building a constrained-target version; it is

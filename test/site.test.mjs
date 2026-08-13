@@ -34,3 +34,13 @@ test('language and editor pages publish lint and VS Code media honestly', async 
   assert.match(editor, /vscode-kalcite-preview\.mp4/);
   assert.match(editor, /not.*live LSP diagnostics/i);
 });
+
+test('site positions NumWorks as a reference implementation, not the product identity', async () => {
+  const [home, platforms] = await Promise.all([
+    readFile(new URL('../src/pages/index.astro', import.meta.url), 'utf8'),
+    readFile(new URL('../src/pages/platforms.astro', import.meta.url), 'utf8'),
+  ]);
+  assert.match(home, /Native targets, with explicit delivery status/);
+  assert.match(platforms, /Constrained hardware reference: NumWorks/);
+  assert.doesNotMatch(home, /from a NumWorks calculator/);
+});
