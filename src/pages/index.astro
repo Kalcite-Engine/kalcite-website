@@ -7,11 +7,12 @@ import { links } from '../config';
 <Base>
   <section class="hero">
     <div>
-      <p class="eyebrow">A language • a 2D engine • a smaller runtime</p>
-      <h1>Make games. Build apps. Keep the <em>weight</em> off.</h1>
+      <p class="eyebrow">A language • a scene engine • a smaller runtime</p>
+      <h1>Build games, tools, and future native UI. Keep the <em>weight</em> off.</h1>
       <p class="lead">
-        Kalcite is a compiled language and 2D engine for people who want direct, understandable
-        tools—from a NumWorks calculator to native desktop development.
+        Kalcite is a compiled language and scene engine for people who want direct, understandable
+        tools—from a NumWorks calculator to native desktop development. Its application UI path is
+        explicit about what exists today and what is still planned.
       </p>
       <div class="actions">
         <a class="button warm" href={links.docs}>Get started</a><a
@@ -63,6 +64,21 @@ public class Bullet extend Entity &#123;
 
 private Pool[Bullet; 32] bullets;
 private Handle[Bullet] bullet;</code></pre>
+    </div>
+  </section>
+  <section class="section split">
+    <div>
+      <p class="eyebrow">Applications and UI</p><h2>Scenes can grow beyond games.</h2><p
+        class="section-intro"
+      >
+        Static controls, containers, focus, and signals already share the engine pipeline. Adaptive
+        desktop UI, text, bindings, and accessibility are planned extensions—not marketing claims.
+      </p><a class="button alt" href="/kalcite-website/applications">Application UI status</a>
+    </div><div class="code-card">
+      <pre><code>profile = "ui"
+capabilities = "window, keyboard"
+
+// Contract validation is work in progress.</code></pre>
     </div>
   </section>
   <div class="tideline"></div>
