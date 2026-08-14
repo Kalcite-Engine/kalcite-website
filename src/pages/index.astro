@@ -1,6 +1,8 @@
 ---
 import Base from '../layouts/Base.astro';
 import { links } from '../config';
+
+const kallyMedia = `${import.meta.env.BASE_URL}/media/Kally/Source%20Files`;
 ---
 
 <Base>
@@ -23,7 +25,7 @@ import { links } from '../config';
     </div>
     <figure class="kally-portrait kally-portrait--hero">
       <img
-        src="/media/Kally/Source%20Files/IntegrationIcon/Kally.svg"
+        src={`${kallyMedia}/IntegrationIcon/Kally.svg`}
         alt="Kally, the Kalcite axolotl mascot"
       />
     </figure>
@@ -114,7 +116,7 @@ capabilities = "window, keyboard"
       </p><a class="button alt" href="/kalcite-website/editor">Tooling status</a>
     </div><figure class="kally-portrait kally-portrait--editor">
       <img
-        src="/media/Kally/Source%20Files/GitHubOrgaIcon/Kally.png"
+        src={`${kallyMedia}/GitHubOrgaIcon/Kally.png`}
         alt="Pixel-art portrait of Kally"
         loading="lazy"
       />
@@ -151,7 +153,7 @@ capabilities = "window, keyboard"
         </p><a class="button alt" href="/kalcite-website/kally">Meet Kally</a>
       </div><figure class="kally-portrait kally-portrait--avatar">
         <img
-          src="/media/Kally/Source%20Files/GitHubOrgaIcon/Kally.png"
+          src={`${kallyMedia}/GitHubOrgaIcon/Kally.png`}
           alt="Pixel-art portrait of Kally"
           loading="lazy"
         />
