@@ -22,3 +22,8 @@ npm run build
 ```
 
 External destinations live in `src/config.ts`. Kally artwork is deliberately represented by visible placeholders only.
+# License
+
+The website source is licensed under [MIT](LICENSE). Kally visual assets have a
+separate copyright and usage notice in
+[`public/media/Kally/LICENSE.md`](public/media/Kally/LICENSE.md).
