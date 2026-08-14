@@ -441,6 +441,67 @@ figure.media-card figcaption {
   color: var(--quiet);
   font-size: 0.95rem;
 }
+.kally-portrait {
+  display: grid;
+  place-items: center;
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 1.5rem;
+  background:
+    radial-gradient(circle at 22% 18%, rgb(255 255 255 / 68%), transparent 31%),
+    linear-gradient(145deg, var(--aqua), var(--surface));
+  box-shadow: var(--shadow);
+}
+.kally-portrait img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.kally-portrait--hero {
+  min-height: 23rem;
+  padding: 1.5rem;
+}
+.kally-portrait--wide {
+  min-height: 18rem;
+  padding: 1.5rem;
+  margin: 0 0 2rem;
+}
+.kally-portrait--editor {
+  min-height: 18rem;
+  padding: 1.25rem;
+}
+.kally-portrait--editor img,
+.kally-portrait--avatar img {
+  image-rendering: pixelated;
+}
+.kally-portrait--avatar {
+  min-height: 15rem;
+  padding: 1.25rem;
+}
+.kally-notes {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin: 2rem 0;
+}
+.kally-notes article {
+  padding: 1.15rem;
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  background: var(--muted);
+}
+.kally-notes h3 {
+  margin: 0 0 0.45rem;
+}
+.kally-notes p {
+  margin: 0;
+  color: var(--quiet);
+}
+.kally-reference {
+  background: #9cd0ee;
+}
 .site-footer {
   border-top: 1px solid var(--line);
   max-width: 1180px;
@@ -520,6 +581,9 @@ figure.media-card figcaption {
     max-width: 13ch;
   }
   .feature-list {
+    grid-template-columns: 1fr;
+  }
+  .kally-notes {
     grid-template-columns: 1fr;
   }
   .process {

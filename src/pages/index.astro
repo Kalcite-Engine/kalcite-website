@@ -1,6 +1,5 @@
 ---
 import Base from '../layouts/Base.astro';
-import MascotSlot from '../components/MascotSlot.astro';
 import { links } from '../config';
 ---
 
@@ -22,7 +21,12 @@ import { links } from '../config';
         ><a class="button alt" href={links.github}>GitHub ↗</a>
       </div>
     </div>
-    <MascotSlot size="hero" label="Hero mascot placeholder" />
+    <figure class="kally-portrait kally-portrait--hero">
+      <img
+        src="/media/Kally/Source%20Files/IntegrationIcon/Kally.svg"
+        alt="Kally, the Kalcite axolotl mascot"
+      />
+    </figure>
   </section>
   <div class="tideline"></div>
   <div class="band">
@@ -108,7 +112,13 @@ capabilities = "window, keyboard"
         editor exists as a project crate; its public workflow documentation stays carefully scoped
         while it evolves.
       </p><a class="button alt" href="/kalcite-website/editor">Tooling status</a>
-    </div><MascotSlot size="wide" label="Conceptual editor mascot placeholder" />
+    </div><figure class="kally-portrait kally-portrait--editor">
+      <img
+        src="/media/Kally/Source%20Files/GitHubOrgaIcon/Kally.png"
+        alt="Pixel-art portrait of Kally"
+        loading="lazy"
+      />
+    </figure>
   </section>
   <section class="section">
     <p class="eyebrow">Targets, honestly</p><h2>
@@ -136,10 +146,16 @@ capabilities = "window, keyboard"
         <p class="eyebrow">Kally</p><h2>
           An axolotl, a little calcite, and plenty of room to grow.
         </h2><p class="section-intro">
-          Kally is Kalcite’s mascot. Official artwork belongs here when it is ready; this site
-          deliberately keeps that space open and useful in the meantime.
+          Kally is the little axolotl who keeps watch over the mineral springs beneath the
+          workshop—collecting useful fragments and helping builders find a clear way forward.
         </p><a class="button alt" href="/kalcite-website/kally">Meet Kally</a>
-      </div><MascotSlot size="square" label="Kally introduction placeholder" />
+      </div><figure class="kally-portrait kally-portrait--avatar">
+        <img
+          src="/media/Kally/Source%20Files/GitHubOrgaIcon/Kally.png"
+          alt="Pixel-art portrait of Kally"
+          loading="lazy"
+        />
+      </figure>
     </section>
   </div>
   <section class="section">

@@ -1,36 +1,70 @@
 ---
 import Base from '../layouts/Base.astro';
-import MascotSlot from '../components/MascotSlot.astro';
 ---
 
 <Base title="Kally"
   ><header class="page-header">
-    <p class="eyebrow">Kalcite mascot</p><h1>Meet Kally.</h1><p class="lead">
-      Kally is the axolotl mascot of Kalcite—a quiet companion for a technically serious project.
+    <p class="eyebrow">Kalcite mascot · field notes</p><h1>Meet Kally.</h1><p class="lead">
+      Kally is Kalcite’s axolotl: a small guide for builders who prefer clear paths, visible limits,
+      and a little warmth around serious tools.
     </p>
   </header><article class="page-content">
-    <MascotSlot size="wide" label="Primary Kally artwork placeholder" /><h2>
-      Character description
-    </h2><p>
-      Kally has an off-white or ivory body, a very light belly, simple dark eyes, translucent
-      honey-orange calcite gills, and small mineral facets around parts of the tail.
-    </p><h2>Color palette</h2><p>
-      Ivory, warm white, honey-orange calcite, pale aqua, and dark desaturated blue influence the
-      interface. They are a starting point for coherent art direction, not a replacement for
-      official assets.
-    </p><h2>Design characteristics</h2><p>
-      Soft aquatic forms are paired with occasional mineral facets: friendly, light, and a little
-      crystalline.
-    </p><h2>Mascot usage</h2><p>
-      Use official Kally artwork only when supplied by the project. Keep enough clear space around
-      it, do not recolor it without permission, and do not imply endorsement of unrelated projects.
-    </p><h2>Community artwork / fan art</h2><MascotSlot
-      size="square"
-      label="Community artwork placeholder"
-    /><p>Placeholder for a future community-art policy and gallery.</p><h2>
-      Downloadable assets
-    </h2><MascotSlot size="square" label="Downloadable mascot assets placeholder" /><p>
-      Placeholder for official assets and usage guidance.
+    <figure class="kally-portrait kally-portrait--wide">
+      <img
+        src="/media/Kally/Source%20Files/IntegrationIcon/Kally.svg"
+        alt="Kally, an ivory axolotl with honey-orange crystalline gills"
+      />
+    </figure>
+
+    <p class="definition">
+      <strong>A small piece of lore:</strong> Kally lives near the quiet mineral springs beneath the workshop.
+      When a builder gets lost in a large problem, Kally gathers the useful pieces, leaves the noise behind,
+      and marks a simple way forward.
+    </p>
+
+    <h2>A companion for clear work</h2><p>
+      The calcite facets in Kally’s gills catch the light like notes pinned beside a workbench. They
+      are a reminder of the project’s point of view: make important choices visible, keep tools
+      understandable, and let small systems stay small when they need to.
+    </p><p>
+      Kally is curious rather than magical. There is no hidden world to learn before using
+      Kalcite—just a friendly character who likes tidy programs, careful experiments, and the moment
+      a difficult idea finally becomes concrete.
+    </p>
+
+    <div class="kally-notes">
+      <article>
+        <h3>Favorite place</h3><p>The edge of a warm spring, where pale stone meets blue water.</p>
+      </article>
+      <article>
+        <h3>Field habit</h3><p>Collecting useful fragments and turning them into clear markers.</p>
+      </article>
+      <article>
+        <h3>Workshop rule</h3><p>Keep what matters. Leave the rest where everyone can see it.</p>
+      </article>
+    </div>
+
+    <h2>Visual reference</h2><figure class="media-card kally-reference">
+      <img
+        src="/media/Kally/Source%20Files/RefSeet/Kally_The_Axolotl.png"
+        alt="Kally character reference sheet showing front, side, back, and color details"
+        loading="lazy"
+      />
+      <figcaption>
+        Official Kally reference sheet: ivory body, pale aqua details, and honey-orange mineral
+        gills.
+      </figcaption>
+    </figure>
+
+    <h2>Artwork use</h2><p>
+      Fan art inspired by Kally is welcome. Please do not present it as official Kalcite artwork or
+      imply that its creator is DrapNard or is endorsed by the project.
+    </p><p>
+      Commercial use of the supplied Kally artwork requires visible attribution to DrapNard and a
+      clear statement that the artwork is owned by DrapNard, not by the commercial user. The full
+      terms apply to every asset and source file in the Kally media folder.
+    </p><p>
+      <a class="text-link" href="/media/Kally/LICENSE.md">Read the Kally artwork licence →</a>
     </p>
   </article></Base
 >
